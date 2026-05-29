@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Yonex EZONE 历代型号对比 - 完整世代演进史</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; background: #f5f7fa; color: #333; padding: 20px; }
+  .container { max-width: 1200px; margin: 0 auto; }
+  h1 { text-align: center; font-size: 2em; color: #003da5; margin: 30px 0 8px; }
+  h1 small { display: block; font-size: 0.5em; color: #666; font-weight: normal; margin-top: 4px; }
+  .subtitle { text-align: center; color: #666; margin-bottom: 40px; font-size: 1em; }
+
+  /* Timeline */
+  .timeline { position: relative; padding: 20px 0 40px; }
+  .timeline::before { content: ''; position: absolute; left: 50%; top: 0; bottom: 0; width: 4px; background: linear-gradient(to bottom, #003da5, #66ccff); transform: translateX(-50%); border-radius: 2px; }
+  .gen-card { position: relative; width: 50%; padding: 0 40px 40px; }
+  .gen-card:nth-child(odd) { left: 0; text-align: right; }
+  .gen-card:nth-child(even) { left: 50%; text-align: left; }
+  .gen-card .dot { position: absolute; top: 20px; width: 20px; height: 20px; background: #003da5; border: 4px solid #66ccff; border-radius: 50%; z-index: 2; }
+  .gen-card:nth-child(odd) .dot { right: -10px; }
+  .gen-card:nth-child(even) .dot { left: -10px; }
+  .gen-card .content { background: #fff; border-radius: 12px; padding: 24px; box-shadow: 0 2px 12px rgba(0,0,0,0.08); border-left: 4px solid #003da5; display: inline-block; text-align: left; max-width: 100%; }
+  .gen-card:nth-child(odd) .content { border-left: none; border-right: 4px solid #003da5; }
+
+  .gen-card .gen-badge { display: inline-block; background: #003da5; color: #fff; padding: 4px 14px; border-radius: 20px; font-size: 0.75em; font-weight: 600; margin-bottom: 8px; }
+  .gen-card h2 { font-size: 1.3em; color: #003da5; margin-bottom: 4px; }
+  .gen-card .year { color: #888; font-size: 0.9em; margin-bottom: 12px; }
+  .gen-card .player { font-size: 0.85em; color: #555; margin-bottom: 10px; font-style: italic; }
+  .gen-card .player strong { color: #003da5; font-style: normal; }
+  .spec-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 16px; margin: 12px 0; font-size: 0.88em; }
+  .spec-grid .label { color: #888; }
+  .spec-grid .value { font-weight: 600; color: #222; }
+  .tech-list { margin: 10px 0; font-size: 0.88em; }
+  .tech-list li { list-style: none; padding: 3px 0; }
+  .tech-list li::before { content: '✓ '; color: #003da5; font-weight: bold; }
+  .upgrade { margin: 10px 0 0; padding: 12px; background: #eef6ff; border-radius: 8px; font-size: 0.88em; border-left: 3px solid #003da5; }
+  .upgrade strong { color: #003da5; }
+
+  /* Table Section */
+  .table-section { margin-top: 50px; }
+  .table-section h2 { text-align: center; font-size: 1.5em; color: #003da5; margin-bottom: 20px; }
+  .table-wrapper { overflow-x: auto; }
+  table { width: 100%; border-collapse: collapse; background: #fff; border-radius: 12px; overflow: hidden; box-shadow: 0 2px 12px rgba(0,0,0,0.08); font-size: 0.85em; }
+  thead { background: #003da5; color: #fff; }
+  th { padding: 14px 12px; text-align: center; font-weight: 600; }
+  td { padding: 12px; text-align: center; border-bottom: 1px solid #eee; vertical-align: top; }
+  tr:hover { background: #f0f7ff; }
+  td:first-child { font-weight: 600; color: #003da5; }
+  .change-up { color: #2e7d32; }
+  .change-down { color: #c62828; }
+  .tag { display: inline-block; padding: 2px 10px; border-radius: 12px; font-size: 0.78em; font-weight: 600; margin: 1px; }
+  .tag-new { background: #e8f5e9; color: #2e7d32; }
+  .tag-imp { background: #fff3e0; color: #e65100; }
+  .tag-key { background: #e3f2fd; color: #1565c0; }
+  .footer { text-align: center; color: #888; font-size: 0.8em; margin: 40px 0 20px; }
+
+  @media (max-width: 768px) {
+    .timeline::before { left: 20px; }
+    .gen-card, .gen-card:nth-child(even) { width: 100%; left: 0; padding-left: 50px; padding-right: 0; text-align: left; }
+    .gen-card:nth-child(odd) .dot, .gen-card:nth-child(even) .dot { left: 10px; }
+    .gen-card:nth-child(odd) .content, .gen-card:nth-child(even) .content { border-left: 4px solid #003da5; border-right: none; }
+    .spec-grid { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+<h1>Yonex EZONE 历代型号演进史<small>从2009到2024 — 覆盖 EZONE 98 主力型号</small></h1>
+<p class="subtitle">Yonex EZONE 系列自 2009 年推出以来，每1.5-3年更新一次，至今共7代。以下是每一代的详细介绍与对比。</p>
+
+<div class="timeline">
+
+<!-- Gen 1 -->
+<div class="gen-card">
+  <div class="dot"></div>
+  <div class="content">
+    <span class="gen-badge">第 1 代</span>
+    <h2>Yonex EZONE (RQiS 系列)</h2>
+    <div class="year">2009 年发布</div>
+    <div class="player">代言球员：Ana Ivanovic、Marcos Baghdatis</div>
+    <div class="spec-grid">
+      <span class="label">拍面</span><span class="value">98 / 100 sq in</span>
+      <span class="label">重量（穿线）</span><span class="value">~318 g</span>
+      <span class="label">平衡点</span><span class="value">~4 pts HL</span>
+      <span class="label">线床</span><span class="value">16×19</span>
+      <span class="label">硬度 RA</span><span class="value">~68</span>
+      <span class="label">拍框厚度</span><span class="value">~24 mm</span>
+      <span class="label">长度</span><span class="value">27 in</span>
+    </div>
+    <ul class="tech-list">
+      <li>ISOMETRIC 方形拍头技术</li>
+      <li>ELASTIC TI 钛纤维弹性技术</li>
+      <li>高弹性碳纤维 HM Graphite</li>
+      <li>OPS 减震握柄</li>
+    </ul>
+    <div class="upgrade"><strong>⚡ 开启 EZONE 时代</strong><br>以 RQiS 之名推出，主打大甜区 + 减震手感。奠定了 EZONE 系列「易用 + 力量」的核心定位。</div>
+  </div>
+</div>
+
+<!-- Gen 2 -->
+<div class="gen-card">
+  <div class="dot"></div>
+  <div class="content">
+    <span class="gen-badge">第 2 代</span>
+    <h2>Yonex EZONE Xi</h2>
+    <div class="year">2012 年发布</div>
+    <div class="player">代言球员：Ana Ivanovic、Laura Robson</div>
+    <div class="spec-grid">
+      <span class="label">拍面</span><span class="value">98 / 100 sq in</span>
+      <span class="label">重量（穿线）</span><span class="value">~318 g</span>
+      <span class="label">平衡点</span><span class="value">~4 pts HL</span>
+      <span class="label">线床</span><span class="value">16×19</span>
+      <span class="label">硬度 RA</span><span class="value">~67</span>
+      <span class="label">拍框厚度</span><span class="value">~23.5 mm</span>
+      <span class="label">长度</span><span class="value">27 in</span>
+    </div>
+    <ul class="tech-list">
+      <li>NEW ISOMETRIC – 扩大甜区 3%</span></li>
+      <li>TRUSS SYSTEM 拍颈桥接结构（增加稳定性）</li>
+      <li>OPS 减震握柄</li>
+      <li>HM Graphite 碳素</li>
+    </ul>
+    <div class="upgrade"><strong>⚡ 升级亮点</strong><br>引入 Truss System 桥接结构，提升拍颈稳定性。ISOMETRIC 几何优化，甜区比上一代扩大约 3%。减震手感更好。</div>
+  </div>
+</div>
+
+<!-- Gen 3 -->
+<div class="gen-card">
+  <div class="dot"></div>
+  <div class="content">
+    <span class="gen-badge">第 3 代</span>
+    <h2>Yonex EZONE DR</h2>
+    <div class="year">2015 年发布</div>
+    <div class="player">代言球员：Angelique Kerber、Nick Kyrgios</div>
+    <div class="spec-grid">
+      <span class="label">拍面</span><span class="value">98 / 100 sq in</span>
+      <span class="label">重量（穿线）</span><span class="value">~317 g</span>
+      <span class="label">平衡点</span><span class="value">~4 pts HL</span>
+      <span class="label">线床</span><span class="value">16×19</span>
+      <span class="label">硬度 RA</span><span class="value">~66</span>
+      <span class="label">拍框厚度</span><span class="value">~22.5 mm (DR 100 为 24-26 mm)</span>
+      <span class="label">长度</span><span class="value">27 in</span>
+    </div>
+    <ul class="tech-list">
+      <li>TOUGH G-FIBER 加强型石墨纤维（拍颈 + 拍喉）</li>
+      <li>DRYNA 减震握柄</li>
+      <li>ISOMETRIC 拍头</li>
+      <li>OPS 握柄</li>
+    </ul>
+    <div class="upgrade"><strong>⚡ 升级亮点</strong><br>引入 Tough G-Fiber 高韧性纤维材料，提升拍颈刚性与力量传输效率。DR（Double Razor）命名代表更强的出球穿透力。手感明显比前代更脆、反馈更直接。Kerber 凭此拍拿下 2016 澳网。</div>
+  </div>
+</div>
+
+<!-- Gen 4 -->
+<div class="gen-card">
+  <div class="dot"></div>
+  <div class="content">
+    <span class="gen-badge">第 4 代</span>
+    <h2>Yonex EZONE (2018)</h2>
+    <div class="year">2018 年 1 月发布</div>
+    <div class="player">代言球员：Angelique Kerber、Nick Kyrgios、Naomi Osaka</div>
+    <div class="spec-grid">
+      <span class="label">拍面</span><span class="value">98 / 100 sq in</span>
+      <span class="label">重量（穿线）</span><span class="value">~317 g</span>
+      <span class="label">平衡点</span><span class="value">~4 pts HL</span>
+      <span class="label">线床</span><span class="value">16×19</span>
+      <span class="label">硬度 RA</span><span class="value">~68</span>
+      <span class="label">拍框厚度</span><span class="value">23 / 26 / 22 mm</span>
+      <span class="label">长度</span><span class="value">27 in</span>
+    </div>
+    <ul class="tech-list">
+      <li><strong>2G-NAMD 高弹性石墨烯碳纤维</strong>（首次引入）</li>
+      <li>LOCK BOX 拍颈加固设计</li>
+      <li>ISOMETRIC 拍头</li>
+      <li>OPS 减震握柄</li>
+    </ul>
+    <div class="upgrade"><strong>⚡ 重大升级</strong><br>首次引入 2G-NAMD 技术（高速弹性碳纤维），这是 EZONE 历史上最重要的技术拐点。拍框改为 23/26/22 mm 三角分布（更厚头部 = 更多力量）。出球速度明显提升，甜区反馈更脆。Osaka 凭借此款 EZONE 98 拿下 2018 美网 + 2019 澳网！</div>
+  </div>
+</div>
+
+<!-- Gen 5 -->
+<div class="gen-card">
+  <div class="dot"></div>
+  <div class="content">
+    <span class="gen-badge">第 5 代</span>
+    <h2>Yonex EZONE (2020)</h2>
+    <div class="year">2020 年 1 月发布</div>
+    <div class="player">代言球员：Naomi Osaka、Nick Kyrgios、Angelique Kerber</div>
+    <div class="spec-grid">
+      <span class="label">拍面</span><span class="value">98 / 100 sq in</span>
+      <span class="label">重量（穿线）</span><span class="value">~318 g</span>
+      <span class="label">平衡点</span><span class="value">~4 pts HL</span>
+      <span class="label">线床</span><span class="value">16×19</span>
+      <span class="label">硬度 RA</span><span class="value">~67</span>
+      <span class="label">拍框厚度</span><span class="value">23 / 26 / 22 mm</span>
+      <span class="label">长度</span><span class="value">27 in</span>
+      <span class="label">摆动重量</span><span class="value">~323</span>
+    </div>
+    <ul class="tech-list">
+      <li><strong>2G-NAMD SPEED</strong>（升级版高速弹性碳纤维）</li>
+      <li>LOCK BOX 拍颈加固</li>
+      <li>ISOMETRIC 拍头</li>
+      <li>Vibration Dampening Mesh 减震网（握柄内）</li>
+    </ul>
+    <div class="upgrade"><strong>⚡ 升级亮点</strong><br>2G-NAMD 升级为 2G-NAMD SPEED，提升反弹速度。拍框厚度保持，但硬度略降（RA 68→67），提升舒适度。握柄内加入减震网，手感更柔和。整体更偏向操控型力量拍。</div>
+  </div>
+</div>
+
+<!-- Gen 6 -->
+<div class="gen-card">
+  <div class="dot"></div>
+  <div class="content">
+    <span class="gen-badge">第 6 代</span>
+    <h2>Yonex EZONE (2022)</h2>
+    <div class="year">2022 年 1 月发布</div>
+    <div class="player">代言球员：Naomi Osaka、Nick Kyrgios、Casper Ruud</div>
+    <div class="spec-grid">
+      <span class="label">拍面</span><span class="value">98 / 100 sq in</span>
+      <span class="label">重量（穿线）</span><span class="value">~318 g</span>
+      <span class="label">平衡点</span><span class="value">~4 pts HL</span>
+      <span class="label">线床</span><span class="value">16×19</span>
+      <span class="label">硬度 RA</span><span class="value">~66</span>
+      <span class="label">拍框厚度</span><span class="value">23 / 26 / 22 mm</span>
+      <span class="label">长度</span><span class="value">27 in</span>
+      <span class="label">摆动重量</span><span class="value">~324</span>
+    </div>
+    <ul class="tech-list">
+      <li><strong>2G-NAMD SPEED 升级版</strong></li>
+      <li><strong>2G-NAMD FLEX CONCEPT</strong>（拍颈柔性碳纤维）</li>
+      <li>LOCK BOX 拍颈加固</li>
+      <li>ISOMETRIC 拍头</li>
+      <li>Vibration Dampening Mesh 减震网</li>
+      <li>新外观设计（深蓝+霓虹绿/红）</li>
+    </ul>
+    <div class="upgrade"><strong>⚡ 重大升级</strong><br>横空出世的 NAMD FLEX CONCEPT — 拍颈加入柔性层，在保持力量的同时大幅提升舒适度。RA 降至 66，手感明显比 2020 更软、更吸震。2022 EZONE 被誉为「史上最好打、最全能」的一代。Ruud 凭此打入法网决赛 + 世界 No.2。</div>
+  </div>
+</div>
+
+<!-- Gen 7 -->
+<div class="gen-card">
+  <div class="dot"></div>
+  <div class="content">
+    <span class="gen-badge">第 7 代</span>
+    <h2>Yonex EZONE (2024)</h2>
+    <div class="year">2024 年 1 月发布</div>
+    <div class="player">代言球员：Naomi Osaka、Casper Ruud、Hubert Hurkacz</div>
+    <div class="spec-grid">
+      <span class="label">拍面</span><span class="value">98 / 100 sq in</span>
+      <span class="label">重量（穿线）</span><span class="value">~318 g</span>
+      <span class="label">平衡点</span><span class="value">~5 pts HL</span>
+      <span class="label">线床</span><span class="value">16×19</span>
+      <span class="label">硬度 RA</span><span class="value">~63-64</span>
+      <span class="label">拍框厚度</span><span class="value">23 / 26 / 22 mm</span>
+      <span class="label">长度</span><span class="value">27 in</span>
+      <span class="label">摆动重量</span><span class="value">~322-326</span>
+    </div>
+    <ul class="tech-list">
+      <li><strong>2G-NAMD SPEED 再升级</strong></li>
+      <li><strong>FLEX CONCEPT 强化</strong>（拍颈 + 拍喉多点柔性区）</li>
+      <li>LOCK BOX 拍颈加固</li>
+      <li>ISOMETRIC 拍头</li>
+      <li>Vibration Dampening Mesh 减震网 2.0</li>
+      <li>新配色 — 海军蓝 + 青绿</li>
+    </ul>
+    <div class="upgrade"><strong>⚡ 最新一代升级</strong><br>RA 硬度从 66 大幅降至 63-64 — 历代最柔、最舒适！FLEX CONCEPT 区域扩大至拍喉多点。但力量输出依然足够（得益于 2G-NAMD SPEED 的高弹性）。平衡点略偏头轻（5pts HL vs 4pts），操控性更强。经典深蓝 + 青绿配色，颜值在线。</div>
+  </div>
+</div>
+
+</div><!-- /timeline -->
+
+<!-- Comparison Table -->
+<div class="table-section">
+  <h2>📊 EZONE 98 历代规格对比总表</h2>
+  <div class="table-wrapper">
+    <table>
+      <thead>
+        <tr>
+          <th>世代</th>
+          <th>型号名</th>
+          <th>年份</th>
+          <th>重量(g)<br><small>穿线</small></th>
+          <th>平衡</th>
+          <th>RA 硬度</th>
+          <th>拍框<br><small>mm</small></th>
+          <th>线床</th>
+          <th>关键技术</th>
+          <th>代表球员</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><span class="tag tag-key">1st</span></td>
+          <td>RQiS</td>
+          <td>2009</td>
+          <td>~318</td>
+          <td>4HL</td>
+          <td>~68</td>
+          <td>~24</td>
+          <td>16×19</td>
+          <td>Elastic Ti, OPS</td>
+          <td>Ivanovic, Baghdatis</td>
+        </tr>
+        <tr>
+          <td><span class="tag tag-key">2nd</span></td>
+          <td>EZONE Xi</td>
+          <td>2012</td>
+          <td>~318</td>
+          <td>4HL</td>
+          <td>~67</td>
+          <td>~23.5</td>
+          <td>16×19</td>
+          <td>Truss System, ISOMETRIC+</td>
+          <td>Ivanovic, Robson</td>
+        </tr>
+        <tr>
+          <td><span class="tag tag-key">3rd</span></td>
+          <td>EZONE DR</td>
+          <td>2015</td>
+          <td>~317</td>
+          <td>4HL</td>
+          <td>~66</td>
+          <td>~22.5</td>
+          <td>16×19</td>
+          <td>Tough G-Fiber</td>
+          <td>Kerber, Kyrgios</td>
+        </tr>
+        <tr>
+          <td><span class="tag tag-key">4th</span></td>
+          <td>EZONE 2018</td>
+          <td>2018</td>
+          <td>~317</td>
+          <td>4HL</td>
+          <td>~68</td>
+          <td>23/26/22</td>
+          <td>16×19</td>
+          <td><span class="tag tag-new">2G-NAMD</span></td>
+          <td>Osaka, Kerber</td>
+        </tr>
+        <tr>
+          <td><span class="tag tag-key">5th</span></td>
+          <td>EZONE 2020</td>
+          <td>2020</td>
+          <td>~318</td>
+          <td>4HL</td>
+          <td>~67</td>
+          <td>23/26/22</td>
+          <td>16×19</td>
+          <td><span class="tag tag-new">2G-NAMD SPEED</span></td>
+          <td>Osaka, Kyrgios</td>
+        </tr>
+        <tr>
+          <td><span class="tag tag-key">6th</span></td>
+          <td>EZONE 2022</td>
+          <td>2022</td>
+          <td>~318</td>
+          <td>4HL</td>
+          <td class="change-down">~66</td>
+          <td>23/26/22</td>
+          <td>16×19</td>
+          <td><span class="tag tag-new">FLEX CONCEPT</span> + NAMD SPEED</td>
+          <td>Osaka, Ruud</td>
+        </tr>
+        <tr style="background: #e3f2fd;">
+          <td><span class="tag tag-key" style="background:#e65100;">7th</span></td>
+          <td><strong>EZONE 2024</strong></td>
+          <td>2024</td>
+          <td>~318</td>
+          <td class="change-up">5HL</td>
+          <td class="change-down"><strong>~63-64</strong></td>
+          <td>23/26/22</td>
+          <td>16×19</td>
+          <td><span class="tag tag-imp">FLEX CONCEPT +</span> <span class="tag tag-new">NAMD SPEED v3</span></td>
+          <td>Osaka, Ruud, Hurkacz</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<!-- Key Tech Evolution -->
+<div class="table-section">
+  <h2>🔬 关键技术演进时间线</h2>
+  <div class="table-wrapper">
+    <table>
+      <thead>
+        <tr>
+          <th>技术</th>
+          <th>引入世代</th>
+          <th>说明</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>ISOMETRIC 方形拍头</td><td>1st (2009)</td><td>历代标配，甜区比圆形拍头大 7%</td></tr>
+        <tr><td>OPS 减震握柄</td><td>1st (2009)</td><td>减少击球震动，提升舒适度</td></tr>
+        <tr><td>Elastic Ti</td><td>1st (2009)</td><td>钛纤维弹性技术（1-2 代）</td></tr>
+        <tr><td>Truss System</td><td>2nd (2012)</td><td>拍颈桥接结构，增加稳定性</td></tr>
+        <tr><td>Tough G-Fiber</td><td>3rd (2015)</td><td>拍颈高韧性纤维，力量传输更高效</td></tr>
+        <tr><td><strong>2G-NAMD</strong></td><td><strong>4th (2018)</strong></td><td><strong>里程碑技术，高速弹性碳纤维，出球速度大幅提升</strong></td></tr>
+        <tr><td>2G-NAMD SPEED</td><td>5th (2020)</td><td>NAMD 升级版，回弹更快</td></tr>
+        <tr><td>Vibration Dampening Mesh</td><td>5th (2020)</td><td>握柄内减震网</td></tr>
+        <tr><td><strong>FLEX CONCEPT</strong></td><td><strong>6th (2022)</strong></td><td><strong>拍颈柔性碳纤维，在保持力量的同时大幅提升舒适度</strong></td></tr>
+        <tr><td>FLEX CONCEPT +</td><td>7th (2024)</td><td>柔性区扩大至拍喉多点，RA 降至 63-64 历代最舒适</td></tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<!-- upgrade summary -->
+<div class="table-section">
+  <h2>📈 历代核心升级概览</h2>
+  <div class="table-wrapper">
+    <table>
+      <thead>
+        <tr>
+          <th>升级方向</th>
+          <th>1st→2nd</th>
+          <th>2nd→3rd</th>
+          <th>3rd→4th</th>
+          <th>4th→5th</th>
+          <th>5th→6th</th>
+          <th>6th→7th</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>拍面技术</td>
+          <td>ISOMETRIC+ 扩大 3%</td>
+          <td>—</td>
+          <td>—</td>
+          <td>—</td>
+          <td>—</td>
+          <td>—</td>
+        </tr>
+        <tr>
+          <td>碳纤维材料</td>
+          <td>—</td>
+          <td>Tough G-Fiber</td>
+          <td><strong>2G-NAMD</strong></td>
+          <td>NAMD SPEED</td>
+          <td>NAMD SPEED + FLEX</td>
+          <td>NAMD SPEED v3 + FLEX+</td>
+        </tr>
+        <tr>
+          <td>硬度趋势</td>
+          <td class="change-down">68→67</td>
+          <td class="change-down">67→66</td>
+          <td class="change-up">66→68</td>
+          <td class="change-down">68→67</td>
+          <td class="change-down">67→66</td>
+          <td class="change-down"><strong>66→63</strong></td>
+        </tr>
+        <tr>
+          <td>舒适度</td>
+          <td>↑</td>
+          <td>↑</td>
+          <td>↓（更硬）</td>
+          <td>↑</td>
+          <td>↑↑</td>
+          <td>↑↑↑ 历代最舒适</td>
+        </tr>
+        <tr>
+          <td>力量/速度</td>
+          <td>—</td>
+          <td>↑</td>
+          <td>↑↑ NAMD 革命</td>
+          <td>↑ SPEED 版</td>
+          <td>↑ 持平</td>
+          <td>↑ 保持</td>
+        </tr>
+        <tr>
+          <td>稳定性</td>
+          <td>Truss System</td>
+          <td>G-Fiber 刚性</td>
+          <td>Lock Box</td>
+          <td>Lock Box</td>
+          <td>Lock Box</td>
+          <td>Lock Box</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<!-- Quick Buy Guide -->
+<div class="table-section">
+  <h2>🎯 选拍指南：哪一代适合你？</h2>
+  <div class="table-wrapper">
+    <table>
+      <thead>
+        <tr>
+          <th>需求</th>
+          <th>推荐世代</th>
+          <th>理由</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>追求极致舒适、手感柔软</td><td><strong>7th (2024)</strong></td><td>RA 63-64 历代最低，FLEX CONCEPT+ 最吸震</td></tr>
+        <tr><td>追求力量、旋转、进攻</td><td><strong>4th (2018) / 5th (2020)</strong></td><td>RA 67-68 最硬、NAMD 反应最快</td></tr>
+        <tr><td>全面均衡、好上手</td><td><strong>6th (2022)</strong></td><td>66 RA + FLEX CONCEPT，被誉为一拍走天下的神拍</td></tr>
+        <tr><td>控制导向、含球感好</td><td><strong>3rd (2015) DR</strong></td><td>经典 DR 口碑，含球感细腻，适合技术流</td></tr>
+        <tr><td>想体验 EZONE 起源</td><td><strong>1st (2009) RQiS</strong></td><td>情怀之选，奠定系列基因</td></tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<div class="footer">
+  <p>数据来源：Yonex 官方、Tennis Warehouse、Tennisnerd、Tennis Express 等公开评测</p>
+  <p>注意：以上数据为大致参考值，实际因批次和穿线情况可能有 ±2g / ±1pt 差异</p>
+  <p>更新日期：2026 年 5 月</p>
+</div>
+
+</div>
+</body>
+</html>
